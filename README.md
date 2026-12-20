@@ -9,4 +9,3 @@
 - `alexa.json` — Amazon Alexa フラッシュニューススキル用 JSON フィード
 - `cover.png` — Podcast カバーアート（1400×1400px）
 
-※本リポジトリの配信ファイルは Google Apps Script により毎日自動更新されます。
