@@ -1,4 +1,4 @@
-# podcast-hatenaBlogAll-summary
+# podcast-hatenaBlogAll
 
 はてなブックマーク人気エントリーのAI音声要約（`hatena-cast`）を自動配信する GitHub Pages リポジトリです。
 
